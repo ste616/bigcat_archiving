@@ -1,0 +1,396 @@
+{
+ "2026-07-22_2335_C999": [
+  {
+   "name": "2026-07-22_2335_C999/raw/ASDM.xml",
+   "checksum": "99619011ef330274f2d978e770110863"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/Main.xml",
+   "checksum": "b36b7ff523c2cdbb8ebc9c5da79d4efc"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/Antenna.xml",
+   "checksum": "0ce92310bf979c74ec56d15c94dbc4e2"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/ConfigDescription.xml",
+   "checksum": "8ae423b4ac8bfa4800ccf4f86ac1a5fe"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/CorrelatorMode.xml",
+   "checksum": "75354a56b6844227bc1360ff269b14f3"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/DataDescription.xml",
+   "checksum": "136b3bf0f243513caa4cafb4e96d7d4c"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/ExecBlock.xml",
+   "checksum": "1be4c2072589ccb091549611b2380d9a"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/Feed.xml",
+   "checksum": "2fcbabaa61cb45e2a49b7e27bfbb44d9"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/Field.xml",
+   "checksum": "46fdd30c95710fb6ff8973bddc73604b"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/Flag.xml",
+   "checksum": "92036dca0c475d0d9cf98ebf2cb52ac1"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/Polarization.xml",
+   "checksum": "877a2439f910f4d7c1f3525db10f1e3b"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/Processor.xml",
+   "checksum": "a627f4f7968c500f084c5ef140ab04a2"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/Receiver.xml",
+   "checksum": "4a36aa849694a4fcebdd324b06d3d1c4"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/SBSummary.xml",
+   "checksum": "222945ac09f7febfb4193cee603060e0"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/Scan.xml",
+   "checksum": "9c8c542dcd9d6e3b15efa3ceeb87a483"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/Source.xml",
+   "checksum": "4a990e80d5930c6cc411068abcab821d"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/SpectralWindow.xml",
+   "checksum": "09ec63e914c1b71fd4fc10331f9cd9dc"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/State.xml",
+   "checksum": "272afd99339a2098e8ca7bf30526de51"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/Station.xml",
+   "checksum": "4a879c0dd11438a56b3db597f13a3547"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/Subscan.xml",
+   "checksum": "140fb3cf0b79c5f64872acad6379919b"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/SwitchCycle.xml",
+   "checksum": "b15dc76a78ee85d1d3aa802cd98b062f"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/Weather.xml",
+   "checksum": "737ec3319b6ca7dd50d46ca84861ca67"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/SysCal.xml",
+   "checksum": "ab3fe7ddeaf18a31f7d31a3fdccf0ad6"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/SysPower.xml",
+   "checksum": "a96b7730d79ee2b695ccf4f4e82111cb"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/ASDMBinary/uid___BIGCAT2026APRS_X8aba2b_X8e73c10dba#0a1a1a1",
+   "checksum": "7c04ebfa739d2f5266d046fb10677a5c"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/ASDMBinary/uid___BIGCAT2026APRS_X8aba2b_X8e73c10dba#0a1a2a1",
+   "checksum": "0cbe18f255b1f4b20d5b88a438acdf81"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/ASDMBinary/uid___BIGCAT2026APRS_X8aba2b_X8e73c10dba#0a1a3a1",
+   "checksum": "f59e0b397853410bcf5fb43b0043f7d2"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/ASDMBinary/uid___BIGCAT2026APRS_X8aba2b_X8e73c10dba#0a1a4a1",
+   "checksum": "7ca5225a21e60c9672a17a582caf0f1a"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/ASDMBinary/uid___BIGCAT2026APRS_X8aba2b_X8e73c10dba#0a1a5a1",
+   "checksum": "848659ad6d72f18f52ee58cc02f62163"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/ASDMBinary/uid___BIGCAT2026APRS_X8aba2b_X8e73c10dba#0a1a6a1",
+   "checksum": "2ae69fc9f5f91c22fae24b4384fa5c37"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/ASDMBinary/uid___BIGCAT2026APRS_X8aba2b_X8e73c10dba#0a1a7a1",
+   "checksum": "a843a416664c1f6419c6e5c31a0618b1"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/ASDMBinary/uid___BIGCAT2026APRS_X8aba2b_X8e73c10dba#0a1a8a1",
+   "checksum": "17843fe8e37054e2dafcbf63dc874de1"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/ASDMBinary/uid___BIGCAT2026APRS_X8aba2b_X8e73c10dba#0a1a9a1",
+   "checksum": "ef6ad3d26d18402e44583b84b7309ef0"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/ASDMBinary/uid___BIGCAT2026APRS_X8aba2b_X8e73c10dba#0a1a10a1",
+   "checksum": "022e981955844a0afd14ee0e58c6742e"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/ASDMBinary/uid___BIGCAT2026APRS_X8aba2b_X8e73c10dba#0a1a11a1",
+   "checksum": "45d426658eae5cb5717984f4823c940c"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/ASDMBinary/uid___BIGCAT2026APRS_X8aba2b_X8e73c10dba#0a1a12a1",
+   "checksum": "91a85317ce1c6c211b831606c160c2f7"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/ASDMBinary/uid___BIGCAT2026APRS_X8aba2b_X8e73c10dba#0a1a13a1",
+   "checksum": "2a079146a01b71066321d98292407edb"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/ASDMBinary/uid___BIGCAT2026APRS_X8aba2b_X8e73c10dba#0a1a14a1",
+   "checksum": "863d33756359c29eed3d34bcd3b64fa8"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/ASDMBinary/uid___BIGCAT2026APRS_X8aba2b_X8e73c10dba#0a1a15a1",
+   "checksum": "27deea9634dd718fd70c26cb9fa48002"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/ASDMBinary/uid___BIGCAT2026APRS_X8aba2b_X8e73c10dba#0a1a16a1",
+   "checksum": "02b3f83089de81b76e6c81f7cb2ea9f4"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/ASDMBinary/uid___BIGCAT2026APRS_X8aba2b_X8e73c10dba#0a1a17a1",
+   "checksum": "c0e8deab8ded5dd940cb7fda5dcb5f14"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/ASDMBinary/uid___BIGCAT2026APRS_X8aba2b_X8e73c10dba#0a1a18a1",
+   "checksum": "d1316b4b8451bc4a4d8b903db0b61afd"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/ASDMBinary/uid___BIGCAT2026APRS_X8aba2b_X8e73c10dba#0a1a19a1",
+   "checksum": "6199e1acdd917982b8c49bcdfe7ee76d"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/ASDMBinary/uid___BIGCAT2026APRS_X8aba2b_X8e73c10dba#0a1a20a1",
+   "checksum": "dc77906a457d41b392beba9ecf270555"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/ASDMBinary/uid___BIGCAT2026APRS_X8aba2b_X8e73c10dba#0a1a21a1",
+   "checksum": "7ab537ff6bd0caa06d19ca154edfbc7e"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/ASDMBinary/uid___BIGCAT2026APRS_X8aba2b_X8e73c10dba#0a1a22a1",
+   "checksum": "03eb438d2e462bcc21b1139194fd5315"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/ASDMBinary/uid___BIGCAT2026APRS_X8aba2b_X8e73c10dba#0a1a23a1",
+   "checksum": "195cf8af8a30c937f05c0548eff92d9b"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/ASDMBinary/uid___BIGCAT2026APRS_X8aba2b_X8e73c10dba#0a1a24a1",
+   "checksum": "75506119d3d8dbfc72ff3be0c898a3b5"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/ASDMBinary/uid___BIGCAT2026APRS_X8aba2b_X8e73c10dba#0a1a25a1",
+   "checksum": "f626d43dfabbfa8f21f133502ee87e06"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/ASDMBinary/uid___BIGCAT2026APRS_X8aba2b_X8e73c10dba#0a1a26a1",
+   "checksum": "a54ab0149eff5d47556f18661376aad7"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/ASDMBinary/uid___BIGCAT2026APRS_X8aba2b_X8e73c10dba#0a1a27a1",
+   "checksum": "67fae860c647fe90b277830381dd7a0f"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/ASDMBinary/uid___BIGCAT2026APRS_X8aba2b_X8e73c10dba#0a2a28a1",
+   "checksum": "853f89f55f5d028db84e296d2d199340"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/ASDMBinary/uid___BIGCAT2026APRS_X8aba2b_X8e73c10dba#0a2a29a1",
+   "checksum": "cbac210d1066505fd28748579041e1c0"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/ASDMBinary/uid___BIGCAT2026APRS_X8aba2b_X8e73c10dba#0a2a30a1",
+   "checksum": "2b3465381f27d2b0bc98c6c8ba6fc404"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/ASDMBinary/uid___BIGCAT2026APRS_X8aba2b_X8e73c10dba#0a2a31a1",
+   "checksum": "0e7e19a68754c8534d9e1d45ba04e335"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/ASDMBinary/uid___BIGCAT2026APRS_X8aba2b_X8e73c10dba#0a2a32a1",
+   "checksum": "b1411feed9ea98cef56faad0ad8c9594"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/ASDMBinary/uid___BIGCAT2026APRS_X8aba2b_X8e73c10dba#0a2a33a1",
+   "checksum": "4742a17501d96680dd4e31fffa0ec2db"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/ASDMBinary/uid___BIGCAT2026APRS_X8aba2b_X8e73c10dba#0a2a34a1",
+   "checksum": "0bea3fcca8325b77136579c158a8e3e2"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/ASDMBinary/uid___BIGCAT2026APRS_X8aba2b_X8e73c10dba#0a2a35a1",
+   "checksum": "8b622c45033ee94eb10a2b6ac758ec59"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/ASDMBinary/uid___BIGCAT2026APRS_X8aba2b_X8e73c10dba#0a2a36a1",
+   "checksum": "76214421069b539135228be52d09ff72"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/ASDMBinary/uid___BIGCAT2026APRS_X8aba2b_X8e73c10dba#0a2a37a1",
+   "checksum": "f45bdd584010edbce52f0ceab4d066b6"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/ASDMBinary/uid___BIGCAT2026APRS_X8aba2b_X8e73c10dba#0a2a38a1",
+   "checksum": "8515342d3ae2c7d08d22eb313d3d9500"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/ASDMBinary/uid___BIGCAT2026APRS_X8aba2b_X8e73c10dba#0a2a39a1",
+   "checksum": "487956b8a2d1c1c78432f16946816b48"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/ASDMBinary/uid___BIGCAT2026APRS_X8aba2b_X8e73c10dba#0a2a40a1",
+   "checksum": "37927852cc59b6d596d6e9ca19a76423"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/ASDMBinary/uid___BIGCAT2026APRS_X8aba2b_X8e73c10dba#0a2a41a1",
+   "checksum": "194901381538b7421cef575efa75676a"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/ASDMBinary/uid___BIGCAT2026APRS_X8aba2b_X8e73c10dba#0a2a42a1",
+   "checksum": "a1f34ba3ad37879cd2f10ae84bb785be"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/ASDMBinary/uid___BIGCAT2026APRS_X8aba2b_X8e73c10dba#0a2a43a1",
+   "checksum": "8ef47442c7f9a6f246a4595a2b7fb5eb"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/ASDMBinary/uid___BIGCAT2026APRS_X8aba2b_X8e73c10dba#0a2a44a1",
+   "checksum": "46df87362cb955bd861b0f89099ed70b"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/ASDMBinary/uid___BIGCAT2026APRS_X8aba2b_X8e73c10dba#0a2a45a1",
+   "checksum": "070590b70bf229100d48e65a5b59b7cb"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/ASDMBinary/uid___BIGCAT2026APRS_X8aba2b_X8e73c10dba#0a2a46a1",
+   "checksum": "a2da40b3d046050ad5ad723f4c5244d3"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/ASDMBinary/uid___BIGCAT2026APRS_X8aba2b_X8e73c10dba#0a2a47a1",
+   "checksum": "237ef958a2e906d0d09b454adfd2cd3f"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/ASDMBinary/uid___BIGCAT2026APRS_X8aba2b_X8e73c10dba#0a2a48a1",
+   "checksum": "85e9e5bafa3be5a4fbd65ca6b0605bac"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/ASDMBinary/uid___BIGCAT2026APRS_X8aba2b_X8e73c10dba#0a2a49a1",
+   "checksum": "53d194c8bac95b9c214ec9e94c1578b4"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/ASDMBinary/uid___BIGCAT2026APRS_X8aba2b_X8e73c10dba#0a2a50a1",
+   "checksum": "7174f77b0c6991ea2c3714246c9b6a32"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/ASDMBinary/uid___BIGCAT2026APRS_X8aba2b_X8e73c10dba#0a2a51a1",
+   "checksum": "cefc5c855200fadff3257fa40c6f8d84"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/ASDMBinary/uid___BIGCAT2026APRS_X8aba2b_X8e73c10dba#0a2a52a1",
+   "checksum": "de82d676616e6414b122f5ecd96fe823"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/ASDMBinary/uid___BIGCAT2026APRS_X8aba2b_X8e73c10dba#0a2a53a1",
+   "checksum": "fca6649248c9b513fc8b62d0df92b23b"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/ASDMBinary/uid___BIGCAT2026APRS_X8aba2b_X8e73c10dba#0a2a54a1",
+   "checksum": "a520ce51467674615ae5f432ad599b4c"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/ASDMBinary/uid___BIGCAT2026APRS_X8aba2b_X8e73c10dba#0a2a55a1",
+   "checksum": "067105f32737c5f13e133bec811b5e39"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/ASDMBinary/uid___BIGCAT2026APRS_X8aba2b_X8e73c10dba#0a2a56a1",
+   "checksum": "3e20fa67e10d996542da0c4af5d4d7ba"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/ASDMBinary/uid___BIGCAT2026APRS_X8aba2b_X8e73c10dba#0a2a57a1",
+   "checksum": "764c39cb56e2a05c3a14fcc01bca739e"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/ASDMBinary/uid___BIGCAT2026APRS_X8aba2b_X8e73c10dba#0a2a58a1",
+   "checksum": "d363ebd63a1a8ada46d5f9cffd2293e5"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/ASDMBinary/uid___BIGCAT2026APRS_X8aba2b_X8e73c10dba#0a2a59a1",
+   "checksum": "7e89010be74d4e079be842a3458406c1"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/ASDMBinary/uid___BIGCAT2026APRS_X8aba2b_X8e73c10dba#0a2a60a1",
+   "checksum": "7f9728e4591ae480c5a452fe6b407174"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/ASDMBinary/uid___BIGCAT2026APRS_X8aba2b_X8e73c10dba#0a2a61a1",
+   "checksum": "56a85d4f2848a17d903147a03a31ddcf"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/ASDMBinary/uid___BIGCAT2026APRS_X8aba2b_X8e73c10dba#0a2a62a1",
+   "checksum": "2e0f04e0caf2487301a8d551aadc7aa2"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/ASDMBinary/uid___BIGCAT2026APRS_X8aba2b_X8e73c10dba#0a2a63a1",
+   "checksum": "1df3b2b290aa5ad66e7160ae823be5e5"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/ASDMBinary/uid___BIGCAT2026APRS_X8aba2b_X8e73c10dba#0a2a64a1",
+   "checksum": "f483e2faa4b124a25d727d9d063cffe4"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/ASDMBinary/uid___BIGCAT2026APRS_X8aba2b_X8e73c10dba#0a2a65a1",
+   "checksum": "2ef524362b3e0a371962a4279c23ee1b"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/ASDMBinary/uid___BIGCAT2026APRS_X8aba2b_X8e73c10dba#0a2a66a1",
+   "checksum": "e49e45d6fafa6d1f6ff6ad94a222cecc"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/ASDMBinary/uid___BIGCAT2026APRS_X8aba2b_X8e73c10dba#0a2a67a1",
+   "checksum": "7ae38090abbf9c3556e2c6d9715a5df1"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/ASDMBinary/uid___BIGCAT2026APRS_X8aba2b_X8e73c10dba#0a2a68a1",
+   "checksum": "97a7cdbf587463926417de2e94179862"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/ASDMBinary/uid___BIGCAT2026APRS_X8aba2b_X8e73c10dba#0a2a69a1",
+   "checksum": "ade538a26010eb61f88b9a04afff90ff"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/ASDMBinary/uid___BIGCAT2026APRS_X8aba2b_X8e73c10dba#0a2a70a1",
+   "checksum": "cdea0925d730eb8093ca37ceaae7a840"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/ASDMBinary/uid___BIGCAT2026APRS_X8aba2b_X8e73c10dba#0a2a71a1",
+   "checksum": "f0fa9b13dfb43539da154e8724668a54"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/ASDMBinary/uid___BIGCAT2026APRS_X8aba2b_X8e73c10dba#0a2a72a1",
+   "checksum": "414af13492b38838bcbbfa5be8471b1b"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/ASDMBinary/uid___BIGCAT2026APRS_X8aba2b_X8e73c10dba#0a2a73a1",
+   "checksum": "360e506a1af43841b2007567e7da4d84"
+  },
+  {
+   "name": "2026-07-22_2335_C999/raw/ASDMBinary/uid___BIGCAT2026APRS_X8aba2b_X8e73c10dba#0a2a74a1",
+   "checksum": "0c7fa1b1a35e1e0c51e42ae5bc1c0157"
+  }
+ ]
+}
