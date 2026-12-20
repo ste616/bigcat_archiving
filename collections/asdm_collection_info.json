@@ -4126,6 +4126,36 @@
    "presentOnDisk": true,
    "project_code": "C3824",
    "maintenance": false
+  },
+  {
+   "name": "2026-12-20_1431_C3864",
+   "versionUsed": 1,
+   "isASDM": true,
+   "asdmFaulty": true,
+   "faultReason": "Missing main table",
+   "fixDirPresent": false,
+   "rawNeedsFixing": false,
+   "fixNeedsFixing": false,
+   "datasetDir": "",
+   "datasetConverted": false,
+   "presentOnDisk": true,
+   "project_code": "C3864",
+   "maintenance": false
+  },
+  {
+   "name": "2026-12-20_1440_C3864",
+   "versionUsed": 1,
+   "isASDM": true,
+   "asdmFaulty": true,
+   "faultReason": "Missing main table",
+   "fixDirPresent": false,
+   "rawNeedsFixing": false,
+   "fixNeedsFixing": false,
+   "datasetDir": "",
+   "datasetConverted": false,
+   "presentOnDisk": true,
+   "project_code": "C3864",
+   "maintenance": false
   }
  ],
  "C3550": [
@@ -31627,6 +31657,55 @@
    "readyForDeletion": false,
    "deleted": false,
    "backupDiskUUID": ""
+  },
+  {
+   "collectionName": "C3707_2026-12-19_1835_C3707",
+   "asdmList": [
+    {
+     "name": "2026-12-19_1835_C3707",
+     "versionUsed": 1,
+     "isASDM": true,
+     "asdmFaulty": false,
+     "faultReason": "",
+     "fixDirPresent": false,
+     "rawNeedsFixing": false,
+     "fixNeedsFixing": false,
+     "datasetDir": "raw",
+     "datasetConverted": false,
+     "presentOnDisk": true,
+     "project_code": "C3707",
+     "maintenance": false,
+     "start_mjd": 61393.80000682368,
+     "end_mjd": 61394.20413694868
+    },
+    {
+     "name": "2026-12-20_0453_C3707",
+     "versionUsed": 1,
+     "isASDM": true,
+     "asdmFaulty": false,
+     "faultReason": "",
+     "fixDirPresent": false,
+     "rawNeedsFixing": false,
+     "fixNeedsFixing": false,
+     "datasetDir": "raw",
+     "datasetConverted": false,
+     "presentOnDisk": true,
+     "project_code": "C3707",
+     "maintenance": false,
+     "start_mjd": 61394.21017157368,
+     "end_mjd": 61394.273953448675
+    }
+   ],
+   "actualCode": "",
+   "ready": true,
+   "excluded": false,
+   "requested": false,
+   "inCASDA": false,
+   "backupRequested": false,
+   "backupConfirmed": false,
+   "readyForDeletion": false,
+   "deleted": false,
+   "backupDiskUUID": ""
   }
  ],
  "C3699": [
@@ -55395,6 +55474,38 @@
    "readyForDeletion": false,
    "deleted": false,
    "backupDiskUUID": ""
+  },
+  {
+   "collectionName": "C3824_2026-12-20_0657_C3824",
+   "asdmList": [
+    {
+     "name": "2026-12-20_0657_C3824",
+     "versionUsed": 1,
+     "isASDM": true,
+     "asdmFaulty": false,
+     "faultReason": "",
+     "fixDirPresent": false,
+     "rawNeedsFixing": false,
+     "fixNeedsFixing": false,
+     "datasetDir": "raw",
+     "datasetConverted": true,
+     "presentOnDisk": true,
+     "project_code": "C3824",
+     "maintenance": false,
+     "start_mjd": 61394.29231200993,
+     "end_mjd": 61394.60302619743
+    }
+   ],
+   "actualCode": "",
+   "ready": true,
+   "excluded": false,
+   "requested": false,
+   "inCASDA": false,
+   "backupRequested": false,
+   "backupConfirmed": false,
+   "readyForDeletion": false,
+   "deleted": false,
+   "backupDiskUUID": ""
   }
  ],
  "C3827": [
@@ -69998,6 +70109,38 @@
      "maintenance": false,
      "start_mjd": 61393.48290869868,
      "end_mjd": 61393.75412757368
+    }
+   ],
+   "actualCode": "",
+   "ready": true,
+   "excluded": false,
+   "requested": false,
+   "inCASDA": false,
+   "backupRequested": false,
+   "backupConfirmed": false,
+   "readyForDeletion": false,
+   "deleted": false,
+   "backupDiskUUID": ""
+  },
+  {
+   "collectionName": "C3864_2026-12-20_1451_C3864",
+   "asdmList": [
+    {
+     "name": "2026-12-20_1451_C3864",
+     "versionUsed": 1,
+     "isASDM": true,
+     "asdmFaulty": false,
+     "faultReason": "",
+     "fixDirPresent": false,
+     "rawNeedsFixing": false,
+     "fixNeedsFixing": false,
+     "datasetDir": "raw",
+     "datasetConverted": false,
+     "presentOnDisk": true,
+     "project_code": "C3864",
+     "maintenance": false,
+     "start_mjd": 61394.62141034994,
+     "end_mjd": 61394.72925303744
     }
    ],
    "actualCode": "",
