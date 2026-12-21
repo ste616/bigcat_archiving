@@ -22983,6 +22983,55 @@
    "readyForDeletion": false,
    "deleted": false,
    "backupDiskUUID": ""
+  },
+  {
+   "collectionName": "MAINT_2026-12-21_0356_C999",
+   "asdmList": [
+    {
+     "name": "2026-12-21_0356_C999",
+     "versionUsed": 1,
+     "isASDM": true,
+     "asdmFaulty": false,
+     "faultReason": "",
+     "fixDirPresent": false,
+     "rawNeedsFixing": false,
+     "fixNeedsFixing": false,
+     "datasetDir": "raw",
+     "datasetConverted": false,
+     "presentOnDisk": true,
+     "project_code": "C999",
+     "maintenance": true,
+     "start_mjd": 61395.16919769711,
+     "end_mjd": 61395.17639382211
+    },
+    {
+     "name": "2026-12-21_0409_C9999",
+     "versionUsed": 1,
+     "isASDM": true,
+     "asdmFaulty": false,
+     "faultReason": "",
+     "fixDirPresent": false,
+     "rawNeedsFixing": false,
+     "fixNeedsFixing": false,
+     "datasetDir": "raw",
+     "datasetConverted": false,
+     "presentOnDisk": true,
+     "project_code": "C9999",
+     "maintenance": true,
+     "start_mjd": 61395.174635212126,
+     "end_mjd": 61395.17648096212
+    }
+   ],
+   "actualCode": "",
+   "ready": true,
+   "excluded": false,
+   "requested": false,
+   "inCASDA": false,
+   "backupRequested": false,
+   "backupConfirmed": false,
+   "readyForDeletion": false,
+   "deleted": false,
+   "backupDiskUUID": ""
   }
  ],
  "V669A": [
@@ -70153,6 +70202,38 @@
    "readyForDeletion": false,
    "deleted": false,
    "backupDiskUUID": ""
+  },
+  {
+   "collectionName": "C3864_2026-12-21_1300_C3864",
+   "asdmList": [
+    {
+     "name": "2026-12-21_1300_C3864",
+     "versionUsed": 1,
+     "isASDM": true,
+     "asdmFaulty": false,
+     "faultReason": "",
+     "fixDirPresent": false,
+     "rawNeedsFixing": false,
+     "fixNeedsFixing": false,
+     "datasetDir": "raw",
+     "datasetConverted": true,
+     "presentOnDisk": true,
+     "project_code": "C3864",
+     "maintenance": false,
+     "start_mjd": 61395.544339594926,
+     "end_mjd": 61395.66704171994
+    }
+   ],
+   "actualCode": "",
+   "ready": true,
+   "excluded": false,
+   "requested": false,
+   "inCASDA": false,
+   "backupRequested": false,
+   "backupConfirmed": false,
+   "readyForDeletion": false,
+   "deleted": false,
+   "backupDiskUUID": ""
   }
  ],
  "C3828": [
@@ -70543,6 +70624,74 @@
      "maintenance": false,
      "start_mjd": 61391.456488296804,
      "end_mjd": 61391.4826507968
+    }
+   ],
+   "actualCode": "",
+   "ready": true,
+   "excluded": false,
+   "requested": false,
+   "inCASDA": false,
+   "backupRequested": false,
+   "backupConfirmed": false,
+   "readyForDeletion": false,
+   "deleted": false,
+   "backupDiskUUID": ""
+  }
+ ],
+ "C3846": [
+  {
+   "collectionName": "C3846_2026-12-20_1731_C3846",
+   "asdmList": [
+    {
+     "name": "2026-12-20_1731_C3846",
+     "versionUsed": 1,
+     "isASDM": true,
+     "asdmFaulty": false,
+     "faultReason": "",
+     "fixDirPresent": false,
+     "rawNeedsFixing": false,
+     "fixNeedsFixing": false,
+     "datasetDir": "raw",
+     "datasetConverted": false,
+     "presentOnDisk": true,
+     "project_code": "C3846",
+     "maintenance": false,
+     "start_mjd": 61394.73188051055,
+     "end_mjd": 61394.85730094805
+    }
+   ],
+   "actualCode": "",
+   "ready": true,
+   "excluded": false,
+   "requested": false,
+   "inCASDA": false,
+   "backupRequested": false,
+   "backupConfirmed": false,
+   "readyForDeletion": false,
+   "deleted": false,
+   "backupDiskUUID": ""
+  }
+ ],
+ "C3877": [
+  {
+   "collectionName": "C3877_2026-12-21_0457_C3877",
+   "asdmList": [
+    {
+     "name": "2026-12-21_0457_C3877",
+     "versionUsed": 1,
+     "isASDM": true,
+     "asdmFaulty": false,
+     "faultReason": "",
+     "fixDirPresent": false,
+     "rawNeedsFixing": false,
+     "fixNeedsFixing": false,
+     "datasetDir": "raw",
+     "datasetConverted": true,
+     "presentOnDisk": true,
+     "project_code": "C3877",
+     "maintenance": false,
+     "start_mjd": 61395.21049854774,
+     "end_mjd": 61395.50815736025
     }
    ],
    "actualCode": "",
