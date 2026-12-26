@@ -20504,11 +20504,12 @@
    "excluded": false,
    "requested": false,
    "inCASDA": false,
-   "backupRequested": false,
+   "backupRequested": true,
    "backupConfirmed": false,
    "readyForDeletion": false,
    "deleted": false,
-   "backupDiskUUID": ""
+   "backupDiskUUID": "",
+   "backupRequestedAt": "2026-12-26T04:03:27.874532+00:00"
   },
   {
    "collectionName": "MAINT_2026-09-23_0434_C999",
