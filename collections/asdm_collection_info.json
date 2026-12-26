@@ -40331,11 +40331,12 @@
    "excluded": false,
    "requested": false,
    "inCASDA": false,
-   "backupRequested": false,
+   "backupRequested": true,
    "backupConfirmed": false,
    "readyForDeletion": false,
    "deleted": false,
-   "backupDiskUUID": ""
+   "backupDiskUUID": "",
+   "backupRequestedAt": "2026-12-26T03:45:35.695227+00:00"
   },
   {
    "collectionName": "C3542_2026-09-21_1700_C3542",
