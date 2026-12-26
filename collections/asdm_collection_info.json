@@ -40369,11 +40369,12 @@
    "excluded": false,
    "requested": false,
    "inCASDA": false,
-   "backupRequested": false,
+   "backupRequested": true,
    "backupConfirmed": false,
    "readyForDeletion": false,
    "deleted": false,
-   "backupDiskUUID": ""
+   "backupDiskUUID": "",
+   "backupRequestedAt": "2026-12-26T04:09:59.668762+00:00"
   },
   {
    "collectionName": "C3542_2026-11-23_0503_C3542",
