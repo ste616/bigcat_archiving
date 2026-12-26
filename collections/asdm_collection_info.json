@@ -43872,11 +43872,12 @@
    "excluded": false,
    "requested": false,
    "inCASDA": false,
-   "backupRequested": false,
+   "backupRequested": true,
    "backupConfirmed": false,
    "readyForDeletion": false,
    "deleted": false,
-   "backupDiskUUID": ""
+   "backupDiskUUID": "",
+   "backupRequestedAt": "2026-12-26T04:27:24.529329+00:00"
   },
   {
    "collectionName": "C3240_2026-09-26_2103_C3240",
