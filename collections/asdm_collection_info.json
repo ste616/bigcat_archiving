@@ -58510,11 +58510,12 @@
    "excluded": false,
    "requested": false,
    "inCASDA": false,
-   "backupRequested": false,
+   "backupRequested": true,
    "backupConfirmed": false,
    "readyForDeletion": false,
    "deleted": false,
-   "backupDiskUUID": ""
+   "backupDiskUUID": "",
+   "backupRequestedAt": "2026-12-26T04:16:44.064363+00:00"
   },
   {
    "collectionName": "C3972_2026-09-23_1007_C3972",
