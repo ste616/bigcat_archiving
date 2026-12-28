@@ -70983,11 +70983,12 @@
    "excluded": false,
    "requested": false,
    "inCASDA": false,
-   "backupRequested": false,
+   "backupRequested": true,
    "backupConfirmed": false,
    "readyForDeletion": false,
    "deleted": false,
-   "backupDiskUUID": ""
+   "backupDiskUUID": "",
+   "backupRequestedAt": "2026-12-28T11:51:40.620879+00:00"
   },
   {
    "collectionName": "C3850_2026-11-20_1741_C3850",
