@@ -46975,11 +46975,12 @@
    "excluded": false,
    "requested": false,
    "inCASDA": false,
-   "backupRequested": false,
+   "backupRequested": true,
    "backupConfirmed": false,
    "readyForDeletion": false,
    "deleted": false,
-   "backupDiskUUID": ""
+   "backupDiskUUID": "",
+   "backupRequestedAt": "2026-12-28T11:45:34.587383+00:00"
   },
   {
    "collectionName": "C3735_2026-11-19_0733_C3735",
