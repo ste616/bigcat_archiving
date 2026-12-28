@@ -57695,11 +57695,12 @@
    "excluded": false,
    "requested": false,
    "inCASDA": false,
-   "backupRequested": false,
+   "backupRequested": true,
    "backupConfirmed": false,
    "readyForDeletion": false,
    "deleted": false,
-   "backupDiskUUID": ""
+   "backupDiskUUID": "",
+   "backupRequestedAt": "2026-12-28T11:36:42.683359+00:00"
   },
   {
    "collectionName": "C3824_2026-12-16_0629_C3824",
