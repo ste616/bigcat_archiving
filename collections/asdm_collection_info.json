@@ -39506,11 +39506,12 @@
    "excluded": false,
    "requested": false,
    "inCASDA": false,
-   "backupRequested": false,
+   "backupRequested": true,
    "backupConfirmed": false,
    "readyForDeletion": false,
    "deleted": false,
-   "backupDiskUUID": ""
+   "backupDiskUUID": "",
+   "backupRequestedAt": "2026-12-28T11:26:03.353106+00:00"
   },
   {
    "collectionName": "C1730_2026-12-16_1931_c1730",
