@@ -33440,6 +33440,57 @@
    "deleted": false,
    "backupDiskUUID": "05a54be5-dcc7-44f4-abbb-8cd04c672563",
    "backupRequestedAt": "2026-12-28T10:35:28.503773+00:00"
+  },
+  {
+   "collectionName": "C3699_2026-12-28_0235_C3699",
+   "asdmList": [
+    {
+     "name": "2026-12-28_0235_C3699",
+     "versionUsed": 1,
+     "isASDM": true,
+     "asdmFaulty": false,
+     "faultReason": "",
+     "fixDirPresent": false,
+     "rawNeedsFixing": false,
+     "fixNeedsFixing": false,
+     "datasetDir": "raw",
+     "datasetConverted": false,
+     "presentOnDisk": true,
+     "sizeMB": 117.37,
+     "project_code": "C3699",
+     "maintenance": false,
+     "start_mjd": 61402.11105477712,
+     "end_mjd": 61402.1153701521
+    },
+    {
+     "name": "2026-12-28_0243_C3699",
+     "versionUsed": 1,
+     "isASDM": true,
+     "asdmFaulty": false,
+     "faultReason": "",
+     "fixDirPresent": false,
+     "rawNeedsFixing": false,
+     "fixNeedsFixing": false,
+     "datasetDir": "raw",
+     "datasetConverted": false,
+     "presentOnDisk": true,
+     "sizeMB": 3928.73,
+     "project_code": "C3699",
+     "maintenance": false,
+     "start_mjd": 61402.116718527126,
+     "end_mjd": 61402.26961390213
+    }
+   ],
+   "actualCode": "",
+   "ready": true,
+   "excluded": false,
+   "requested": false,
+   "inCASDA": false,
+   "backupRequested": false,
+   "backupConfirmed": false,
+   "readyForDeletion": false,
+   "deleted": false,
+   "backupDiskUUID": ""
   }
  ],
  "C3736": [
@@ -33983,10 +34034,10 @@
    "ready": true,
    "excluded": false,
    "requested": true,
-   "inCASDA": false,
+   "inCASDA": true,
    "backupRequested": true,
    "backupConfirmed": true,
-   "readyForDeletion": false,
+   "readyForDeletion": true,
    "deleted": false,
    "backupDiskUUID": "05a54be5-dcc7-44f4-abbb-8cd04c672563",
    "requestedAt": "2026-12-28T06:00:30.992766+00:00"
@@ -38827,10 +38878,10 @@
    "ready": true,
    "excluded": false,
    "requested": true,
-   "inCASDA": false,
+   "inCASDA": true,
    "backupRequested": true,
    "backupConfirmed": true,
-   "readyForDeletion": false,
+   "readyForDeletion": true,
    "deleted": false,
    "backupDiskUUID": "05a54be5-dcc7-44f4-abbb-8cd04c672563",
    "requestedAt": "2026-12-28T06:21:35.436420+00:00"
@@ -42436,10 +42487,10 @@
    "ready": true,
    "excluded": false,
    "requested": true,
-   "inCASDA": false,
+   "inCASDA": true,
    "backupRequested": true,
    "backupConfirmed": true,
-   "readyForDeletion": false,
+   "readyForDeletion": true,
    "deleted": false,
    "backupDiskUUID": "05a54be5-dcc7-44f4-abbb-8cd04c672563",
    "requestedAt": "2026-12-28T06:11:49.313307+00:00"
@@ -42470,10 +42521,10 @@
    "ready": true,
    "excluded": false,
    "requested": true,
-   "inCASDA": false,
+   "inCASDA": true,
    "backupRequested": true,
    "backupConfirmed": true,
-   "readyForDeletion": false,
+   "readyForDeletion": true,
    "deleted": false,
    "backupDiskUUID": "05a54be5-dcc7-44f4-abbb-8cd04c672563",
    "requestedAt": "2026-12-28T06:31:32.759955+00:00"
@@ -47327,10 +47378,10 @@
    "ready": true,
    "excluded": false,
    "requested": true,
-   "inCASDA": false,
+   "inCASDA": true,
    "backupRequested": true,
    "backupConfirmed": true,
-   "readyForDeletion": false,
+   "readyForDeletion": true,
    "deleted": false,
    "backupDiskUUID": "05a54be5-dcc7-44f4-abbb-8cd04c672563",
    "requestedAt": "2026-12-28T06:02:20.265817+00:00"
@@ -53642,6 +53693,39 @@
      "start_mjd": 61379.525912627345,
      "end_mjd": 61379.62451937735,
      "sizeMB": 3618.04
+    }
+   ],
+   "actualCode": "",
+   "ready": true,
+   "excluded": false,
+   "requested": false,
+   "inCASDA": false,
+   "backupRequested": false,
+   "backupConfirmed": false,
+   "readyForDeletion": false,
+   "deleted": false,
+   "backupDiskUUID": ""
+  },
+  {
+   "collectionName": "C3651_2026-12-28_0630_C3651",
+   "asdmList": [
+    {
+     "name": "2026-12-28_0630_C3651",
+     "versionUsed": 1,
+     "isASDM": true,
+     "asdmFaulty": false,
+     "faultReason": "",
+     "fixDirPresent": false,
+     "rawNeedsFixing": false,
+     "fixNeedsFixing": false,
+     "datasetDir": "raw",
+     "datasetConverted": true,
+     "presentOnDisk": true,
+     "sizeMB": 5845.47,
+     "project_code": "C3651",
+     "maintenance": false,
+     "start_mjd": 61402.275096527126,
+     "end_mjd": 61402.49792052711
     }
    ],
    "actualCode": "",
@@ -72026,6 +72110,39 @@
    "readyForDeletion": false,
    "deleted": false,
    "backupDiskUUID": ""
+  },
+  {
+   "collectionName": "C3866_2026-12-28_1200_C3866",
+   "asdmList": [
+    {
+     "name": "2026-12-28_1200_C3866",
+     "versionUsed": 1,
+     "isASDM": true,
+     "asdmFaulty": false,
+     "faultReason": "",
+     "fixDirPresent": false,
+     "rawNeedsFixing": false,
+     "fixNeedsFixing": false,
+     "datasetDir": "raw",
+     "datasetConverted": false,
+     "presentOnDisk": true,
+     "sizeMB": 2034.08,
+     "project_code": "C3866",
+     "maintenance": false,
+     "start_mjd": 61402.50441134618,
+     "end_mjd": 61402.815545283695
+    }
+   ],
+   "actualCode": "",
+   "ready": true,
+   "excluded": false,
+   "requested": false,
+   "inCASDA": false,
+   "backupRequested": false,
+   "backupConfirmed": false,
+   "readyForDeletion": false,
+   "deleted": false,
+   "backupDiskUUID": ""
   }
  ],
  "C3868": [
@@ -72849,6 +72966,57 @@
      "maintenance": false,
      "start_mjd": 61401.10770199586,
      "end_mjd": 61401.14834218337
+    }
+   ],
+   "actualCode": "",
+   "ready": true,
+   "excluded": false,
+   "requested": false,
+   "inCASDA": false,
+   "backupRequested": false,
+   "backupConfirmed": false,
+   "readyForDeletion": false,
+   "deleted": false,
+   "backupDiskUUID": ""
+  },
+  {
+   "collectionName": "C3880_2026-12-28_0130_C3880",
+   "asdmList": [
+    {
+     "name": "2026-12-28_0130_C3880",
+     "versionUsed": 1,
+     "isASDM": true,
+     "asdmFaulty": false,
+     "faultReason": "",
+     "fixDirPresent": false,
+     "rawNeedsFixing": false,
+     "fixNeedsFixing": false,
+     "datasetDir": "raw",
+     "datasetConverted": false,
+     "presentOnDisk": true,
+     "sizeMB": 11680.86,
+     "project_code": "C3880",
+     "maintenance": false,
+     "start_mjd": 61402.067576499,
+     "end_mjd": 61402.084260061485
+    },
+    {
+     "name": "2026-12-28_0154_C3880",
+     "versionUsed": 1,
+     "isASDM": true,
+     "asdmFaulty": false,
+     "faultReason": "",
+     "fixDirPresent": false,
+     "rawNeedsFixing": false,
+     "fixNeedsFixing": false,
+     "datasetDir": "raw",
+     "datasetConverted": false,
+     "presentOnDisk": true,
+     "sizeMB": 21514.88,
+     "project_code": "C3880",
+     "maintenance": false,
+     "start_mjd": 61402.080290982114,
+     "end_mjd": 61402.10868954461
     }
    ],
    "actualCode": "",
@@ -74300,6 +74468,57 @@
      "start_mjd": 61396.81463619899,
      "end_mjd": 61397.024902199,
      "sizeMB": 5315.48
+    }
+   ],
+   "actualCode": "",
+   "ready": true,
+   "excluded": false,
+   "requested": false,
+   "inCASDA": false,
+   "backupRequested": false,
+   "backupConfirmed": false,
+   "readyForDeletion": false,
+   "deleted": false,
+   "backupDiskUUID": ""
+  },
+  {
+   "collectionName": "C3882_2026-12-27_2031_C3882",
+   "asdmList": [
+    {
+     "name": "2026-12-27_2031_C3882",
+     "versionUsed": 1,
+     "isASDM": true,
+     "asdmFaulty": false,
+     "faultReason": "",
+     "fixDirPresent": false,
+     "rawNeedsFixing": false,
+     "fixNeedsFixing": false,
+     "datasetDir": "raw",
+     "datasetConverted": true,
+     "presentOnDisk": true,
+     "sizeMB": 200.59,
+     "project_code": "C3882",
+     "maintenance": false,
+     "start_mjd": 61401.85792367149,
+     "end_mjd": 61401.87031779649
+    },
+    {
+     "name": "2026-12-27_2048_C3882",
+     "versionUsed": 1,
+     "isASDM": true,
+     "asdmFaulty": false,
+     "faultReason": "",
+     "fixDirPresent": false,
+     "rawNeedsFixing": false,
+     "fixNeedsFixing": false,
+     "datasetDir": "raw",
+     "datasetConverted": true,
+     "presentOnDisk": true,
+     "sizeMB": 5056.62,
+     "project_code": "C3882",
+     "maintenance": false,
+     "start_mjd": 61401.86902117149,
+     "end_mjd": 61402.062265734
     }
    ],
    "actualCode": "",
