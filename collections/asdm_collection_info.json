@@ -74198,11 +74198,12 @@
    "excluded": false,
    "requested": false,
    "inCASDA": false,
-   "backupRequested": false,
+   "backupRequested": true,
    "backupConfirmed": false,
    "readyForDeletion": false,
    "deleted": false,
-   "backupDiskUUID": ""
+   "backupDiskUUID": "",
+   "backupRequestedAt": "2026-12-29T06:29:55.701420+00:00"
   },
   {
    "collectionName": "C3862_2026-12-18_1630_C3862",
