@@ -74536,11 +74536,12 @@
    "excluded": false,
    "requested": false,
    "inCASDA": false,
-   "backupRequested": false,
+   "backupRequested": true,
    "backupConfirmed": false,
    "readyForDeletion": false,
    "deleted": false,
-   "backupDiskUUID": ""
+   "backupDiskUUID": "",
+   "backupRequestedAt": "2026-12-29T06:43:22.744651+00:00"
   },
   {
    "collectionName": "C3882_2026-12-22_1927_C3882",
