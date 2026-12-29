@@ -73684,11 +73684,12 @@
    "excluded": false,
    "requested": false,
    "inCASDA": false,
-   "backupRequested": false,
+   "backupRequested": true,
    "backupConfirmed": false,
    "readyForDeletion": false,
    "deleted": false,
-   "backupDiskUUID": ""
+   "backupDiskUUID": "",
+   "backupRequestedAt": "2026-12-29T06:13:40.307561+00:00"
   },
   {
    "collectionName": "C3864_2026-12-15_1504_C3864",
