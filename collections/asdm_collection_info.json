@@ -35712,10 +35712,10 @@
    "ready": true,
    "excluded": false,
    "requested": true,
-   "inCASDA": false,
+   "inCASDA": true,
    "backupRequested": true,
    "backupConfirmed": true,
-   "readyForDeletion": false,
+   "readyForDeletion": true,
    "deleted": false,
    "backupDiskUUID": "05a54be5-dcc7-44f4-abbb-8cd04c672563",
    "requestedAt": "2026-12-28T06:25:39.131861+00:00"
@@ -47684,10 +47684,10 @@
    "ready": true,
    "excluded": false,
    "requested": true,
-   "inCASDA": false,
+   "inCASDA": true,
    "backupRequested": true,
    "backupConfirmed": true,
-   "readyForDeletion": false,
+   "readyForDeletion": true,
    "deleted": false,
    "backupDiskUUID": "05a54be5-dcc7-44f4-abbb-8cd04c672563",
    "requestedAt": "2026-12-28T06:23:59.671410+00:00"
@@ -75049,6 +75049,41 @@
    "deleted": false,
    "backupDiskUUID": "05a54be5-dcc7-44f4-abbb-8cd04c672563",
    "backupRequestedAt": "2026-12-29T08:10:33.840321+00:00"
+  }
+ ],
+ "C3879": [
+  {
+   "collectionName": "C3879_2026-12-28_1934_C3879",
+   "asdmList": [
+    {
+     "name": "2026-12-28_1934_C3879",
+     "versionUsed": 1,
+     "isASDM": true,
+     "asdmFaulty": false,
+     "faultReason": "",
+     "fixDirPresent": false,
+     "rawNeedsFixing": false,
+     "fixNeedsFixing": false,
+     "datasetDir": "raw",
+     "datasetConverted": false,
+     "presentOnDisk": true,
+     "sizeMB": 12602.21,
+     "project_code": "C3879",
+     "maintenance": false,
+     "start_mjd": 61402.82264147962,
+     "end_mjd": 61403.30767266712
+    }
+   ],
+   "actualCode": "",
+   "ready": true,
+   "excluded": false,
+   "requested": false,
+   "inCASDA": false,
+   "backupRequested": false,
+   "backupConfirmed": false,
+   "readyForDeletion": false,
+   "deleted": false,
+   "backupDiskUUID": ""
   }
  ]
 }
