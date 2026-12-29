@@ -40627,11 +40627,12 @@
    "excluded": false,
    "requested": false,
    "inCASDA": false,
-   "backupRequested": false,
+   "backupRequested": true,
    "backupConfirmed": false,
    "readyForDeletion": false,
    "deleted": false,
-   "backupDiskUUID": ""
+   "backupDiskUUID": "",
+   "backupRequestedAt": "2026-12-29T00:24:32.149270+00:00"
   },
   {
    "collectionName": "C3542_2026-11-29_1002_C3542",
