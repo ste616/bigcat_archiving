@@ -31187,10 +31187,10 @@
    "ready": true,
    "excluded": false,
    "requested": true,
-   "inCASDA": false,
+   "inCASDA": true,
    "backupRequested": true,
    "backupConfirmed": true,
-   "readyForDeletion": false,
+   "readyForDeletion": true,
    "deleted": false,
    "backupDiskUUID": "05a54be5-dcc7-44f4-abbb-8cd04c672563",
    "requestedAt": "2026-12-28T06:04:02.414233+00:00"
@@ -41122,10 +41122,10 @@
    "ready": true,
    "excluded": false,
    "requested": true,
-   "inCASDA": false,
+   "inCASDA": true,
    "backupRequested": true,
    "backupConfirmed": true,
-   "readyForDeletion": false,
+   "readyForDeletion": true,
    "deleted": false,
    "backupDiskUUID": "05a54be5-dcc7-44f4-abbb-8cd04c672563",
    "requestedAt": "2026-12-28T06:07:54.678713+00:00"
@@ -62092,6 +62092,39 @@
    "readyForDeletion": false,
    "deleted": false,
    "backupDiskUUID": "05a54be5-dcc7-44f4-abbb-8cd04c672563"
+  },
+  {
+   "collectionName": "CX605_2026-12-30_1059_CX605",
+   "asdmList": [
+    {
+     "name": "2026-12-30_1059_CX605",
+     "versionUsed": 1,
+     "isASDM": true,
+     "asdmFaulty": false,
+     "faultReason": "",
+     "fixDirPresent": false,
+     "rawNeedsFixing": false,
+     "fixNeedsFixing": false,
+     "datasetDir": "raw",
+     "datasetConverted": true,
+     "presentOnDisk": true,
+     "sizeMB": 5863.66,
+     "project_code": "CX605",
+     "maintenance": false,
+     "start_mjd": 61404.4649511865,
+     "end_mjd": 61404.68615512399
+    }
+   ],
+   "actualCode": "",
+   "ready": true,
+   "excluded": false,
+   "requested": false,
+   "inCASDA": false,
+   "backupRequested": false,
+   "backupConfirmed": false,
+   "readyForDeletion": false,
+   "deleted": false,
+   "backupDiskUUID": ""
   }
  ],
  "VT31H": [
@@ -71099,6 +71132,57 @@
    "deleted": false,
    "backupDiskUUID": "05a54be5-dcc7-44f4-abbb-8cd04c672563",
    "backupRequestedAt": "2026-12-28T11:45:49.584486+00:00"
+  },
+  {
+   "collectionName": "C3841_2026-12-29_0800_C3841",
+   "asdmList": [
+    {
+     "name": "2026-12-29_0800_C3841",
+     "versionUsed": 1,
+     "isASDM": true,
+     "asdmFaulty": false,
+     "faultReason": "",
+     "fixDirPresent": false,
+     "rawNeedsFixing": false,
+     "fixNeedsFixing": false,
+     "datasetDir": "raw",
+     "datasetConverted": false,
+     "presentOnDisk": true,
+     "sizeMB": 21.86,
+     "project_code": "C3841",
+     "maintenance": false,
+     "start_mjd": 61403.336126742426,
+     "end_mjd": 61403.33683686741
+    },
+    {
+     "name": "2026-12-29_0804_C3841",
+     "versionUsed": 1,
+     "isASDM": true,
+     "asdmFaulty": false,
+     "faultReason": "",
+     "fixDirPresent": false,
+     "rawNeedsFixing": false,
+     "fixNeedsFixing": false,
+     "datasetDir": "raw",
+     "datasetConverted": true,
+     "presentOnDisk": true,
+     "sizeMB": 21723.14,
+     "project_code": "C3841",
+     "maintenance": false,
+     "start_mjd": 61403.34086905493,
+     "end_mjd": 61404.18596236743
+    }
+   ],
+   "actualCode": "",
+   "ready": true,
+   "excluded": false,
+   "requested": false,
+   "inCASDA": false,
+   "backupRequested": false,
+   "backupConfirmed": false,
+   "readyForDeletion": false,
+   "deleted": false,
+   "backupDiskUUID": ""
   }
  ],
  "C3767": [
@@ -72513,6 +72597,39 @@
    "deleted": false,
    "backupDiskUUID": "05a54be5-dcc7-44f4-abbb-8cd04c672563",
    "backupRequestedAt": "2026-12-29T08:00:35.585726+00:00"
+  },
+  {
+   "collectionName": "C3871_2026-12-30_0500_C3871",
+   "asdmList": [
+    {
+     "name": "2026-12-30_0500_C3871",
+     "versionUsed": 1,
+     "isASDM": true,
+     "asdmFaulty": false,
+     "faultReason": "",
+     "fixDirPresent": false,
+     "rawNeedsFixing": false,
+     "fixNeedsFixing": false,
+     "datasetDir": "raw",
+     "datasetConverted": false,
+     "presentOnDisk": true,
+     "sizeMB": 5685.87,
+     "project_code": "C3871",
+     "maintenance": false,
+     "start_mjd": 61404.210269054936,
+     "end_mjd": 61404.45667524243
+    }
+   ],
+   "actualCode": "",
+   "ready": true,
+   "excluded": false,
+   "requested": false,
+   "inCASDA": false,
+   "backupRequested": false,
+   "backupConfirmed": false,
+   "readyForDeletion": false,
+   "deleted": false,
+   "backupDiskUUID": ""
   }
  ],
  "C3742": [
